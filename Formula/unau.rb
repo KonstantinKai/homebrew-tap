@@ -1,25 +1,25 @@
 class Unau < Formula
   desc "Terminal code review that ends in a file an agent can act on"
   homepage "https://github.com/KonstantinKai/unau"
-  version "0.9.0"
+  version "0.9.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/KonstantinKai/unau/releases/download/v0.9.0/unau-aarch64-apple-darwin.tar.xz"
-      sha256 "b96eeb9cdacf97863c49116ef234f48b9cccbf45ffa9e403cfbac23957fa2a1e"
+      url "https://github.com/KonstantinKai/unau/releases/download/v0.9.1/unau-aarch64-apple-darwin.tar.xz"
+      sha256 "d883fcf651fda3f44b1d7a63f2ce99cd50d217519e5cc79b523ac8831bb93dd1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/KonstantinKai/unau/releases/download/v0.9.0/unau-x86_64-apple-darwin.tar.xz"
-      sha256 "296144f25c555975bd5383354dd0a1eeb1455825a6dcde48bce20f52751c6cd9"
+      url "https://github.com/KonstantinKai/unau/releases/download/v0.9.1/unau-x86_64-apple-darwin.tar.xz"
+      sha256 "e5a5fbfc07814b858196b700b2e3372961f0bfdbbce048dcdadd996b5f16f817"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/KonstantinKai/unau/releases/download/v0.9.0/unau-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e572a7ffb6f39a9294fcbacc18e4866ebfc0b5727f8b1e8d91d718a8796590d4"
+      url "https://github.com/KonstantinKai/unau/releases/download/v0.9.1/unau-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9ac335793fe19446738f13de77a6fae1d17706ba682c15a5006ee9a9f5b69b6a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/KonstantinKai/unau/releases/download/v0.9.0/unau-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d2e2030a3d2ac47aa25d8134dbb507b605f438d84f88a12ea4d789b837686f41"
+      url "https://github.com/KonstantinKai/unau/releases/download/v0.9.1/unau-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8d1b8cadff9153348d5a8b0c36a445983672d70b1b95c63c27d0cf864aa2ac07"
     end
   end
   license "MIT"
